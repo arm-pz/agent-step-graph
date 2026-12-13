@@ -6,6 +6,8 @@ Agent skill that cuts model calls on a repeatable job: plan once, save the plan 
 npx skills add arm-pz/agent-step-graph
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/agent-step-graph
+
 Or copy this folder into your agent's skills directory (`~/.claude/skills/`, `.agents/skills/`, `.cursor/skills/`). The helper needs `python3` 3.9+ (standard library only).
 
 Check it loaded: the skill `agent-step-graph` appears in your agent's skill list.
